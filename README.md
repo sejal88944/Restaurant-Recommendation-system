@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 # Restaurant Recommendation system
 =======
 # **Restaurant Recommendation System**
@@ -125,3 +126,7 @@ This project successfully demonstrates how **machine learning and recommendation
 # sejal
 # sejal
 >>>>>>> 55f0d41b6b251157795d032975a567218d851001
+=======
+# Restaurant
+# Restaurant
+>>>>>>> 4c86397b34f67836d333b23ed63ad15515f98d7b
